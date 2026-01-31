@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+
+</head>
+
+<body>
+    <!-- MENU -->
+    <div class="menu">
+        <div class="logo">
+            <box-icon name='bookmark'></box-icon>
+            <h1>BookMark Manager</h1>
+        </div>
+        <ul>
+            <li class="active"><a href=""><box-icon name='home-alt-2'></box-icon> Home</a></li>
+            <li><a href=""><box-icon name='box'></box-icon> Archived</a></li>
+        </ul>
+        <h6>tags</h6>
+        <ul>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    AI
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Community
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Compatibility
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    CSS
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Design
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Framework
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Git
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    HTML
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    JavaScript
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Layout
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Learning
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Performance
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Practice
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Reference
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Tips
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Tools
+                </div>
+                <span>3</span>
+            </li>
+            <li>
+                <div>
+                    <input type="checkbox" />
+                    Tutorial
+                </div>
+                <span>3</span>
+            </li>
+        </ul>
+    </div>
+    <!-- CONTEUDO -->
+    <div class="conteudo">
+        <header>
+            <input type="text" placeholder="Search by title...">
+            <div>
+                <button>
+                    <box-icon name='plus'></box-icon>
+                    Add Bookmark
+                </button>
+                <img src="https://media.istockphoto.com/id/2168774111/pt/vetorial/avatar-or-person-sign-profile-picture-portrait-icon-user-profile-symbol.jpg?s=612x612&w=0&k=20&c=YmyX8b38b4S8ltIhDFx8YF8EA8EhksW_SjiZkf5ZfAs="
+                    alt="">
+            </div>
+        </header>
+        <div class="titulo">
+            <h2>All bookmarks</h2>
+            <button>
+                <box-icon name='sort-alt-2'></box-icon>
+                Sort by
+            </button>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div class="card-header">
+                    <div class="esquerda">
+                        <img src="https://media.licdn.com/dms/image/v2/C4D0BAQG_rUOmQjzleQ/company-logo_200_200/company-logo_200_200/0/1630502611774?e=2147483647&v=beta&t=v8Vn6Qo3YZ1cbybrsl2c1pIJvW1FGajYKmaQf1F9S1s" alt="">
+                        <div>
+                            <h2>Frontend Mentor</h2>
+                            <h6>frontendmentor.io</h6>
+                        </div>
+                    </div>
+                    <box-icon name='dots-vertical-rounded'></box-icon>
+                </div>
+                <div class="card-content">
+                    <div class="detalhe"></div>
+                    <p>Improve your front-end coding skills by building real projects. Solve real-world HTML, CSS and JavaScript challengs whilst working to professional designs.</p>
+                    <div class="tags">
+                        <div>Pratice</div>
+                        <div>Learning</div>
+                        <div>Community</div>
+                    </div>
+                    <div class="detalhe"></div>
+                </div>
+                <div class="card-footer">
+                    <div>
+                        <span><box-icon type='solid' name='show'></box-icon> 47</span>
+                        <span><box-icon name='time'></box-icon> 23 Sep</span>
+                        <span><box-icon name='calendar-alt' ></box-icon> 15 Jan</span>
+                    </div>
+                    <box-icon name='pin'></box-icon>
+                </div>
+            </div>
+
+             <div class="card">
+                <div class="card-header">
+                    <div class="esquerda">
+                        <img src="https://avatars.githubusercontent.com/u/7565578?s=200&v=4" alt="">
+                        <div>
+                            <h2>MDN Web Docs</h2>
+                            <h6>developer.mozilla.org</h6>
+                        </div>
+                    </div>
+                    <box-icon name='dots-vertical-rounded'></box-icon>
+                </div>
+                <div class="card-content">
+                    <div class="detalhe"></div>
+                    <p>The MDN Web Docs site provides information about Open Web technologies including HTML, CSS APIs for both Web sites and progressive web apps.</p>
+                    <div class="tags">
+                        <div>Reference</div>
+                        <div>HTML</div>
+                        <div>CSS</div>
+                        <div>JavaScript</div>
+                    </div>
+                    <div class="detalhe"></div>
+                </div>
+                <div class="card-footer">
+                    <div>
+                        <span><box-icon type='solid' name='show'></box-icon> 152</span>
+                        <span><box-icon name='time'></box-icon> 24 Sep</span>
+                        <span><box-icon name='calendar-alt' ></box-icon> 10 Jan</span>
+                    </div>
+                    <box-icon name='pin'></box-icon>
+                </div>
+            </div>
+             <div class="card">
+                <div class="card-header">
+                    <div class="esquerda">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="">
+                        <div>
+                            <h2>ReactDocs</h2>
+                            <h6>react.dev</h6>
+                        </div>
+                    </div>
+                    <box-icon name='dots-vertical-rounded'></box-icon>
+                </div>
+                <div class="card-content">
+                    <div class="detalhe"></div>
+                    <p>The library for web and native user interfaces. Build user interfacesout of individual pieces called components.</p>
+                    <div class="tags">
+                        <div>JavaScript</div>
+                        <div>Framework</div>
+                        <div>Reference</div>
+                    </div>
+                    <div class="detalhe"></div>
+                </div>
+                <div class="card-footer">
+                    <div>
+                        <span><box-icon type='solid' name='show'></box-icon> 0</span>
+                        <span><box-icon name='time'></box-icon> Never</span>
+                        <span><box-icon name='calendar-alt' ></box-icon> 20 Feb</span>
+                    </div>
+                    <box-icon name='pin'></box-icon>
+                </div>
+            </div>
+             <div class="card">
+                <div class="card-header">
+                    <div class="esquerda">
+                        <img src="https://images.seeklogo.com/logo-png/55/2/claude-logo-png_seeklogo-554534.png" alt="">
+                        <div>
+                            <h2>Claude</h2>
+                            <h6>claude.ia</h6>
+                        </div>
+                    </div>
+                    <box-icon name='dots-vertical-rounded'></box-icon>
+                </div>
+                <div class="card-content">
+                    <div class="detalhe"></div>
+                    <p>An AI assistant created by Anthropic that can help wiht analysis, writing, coding, math, and cretive asks through natural conversation.</p>
+                    <div class="tags">
+                        <div>Tools</div>
+                        <div>AI</div>
+                        <div>Learning</div>
+                    </div>
+                    <div class="detalhe"></div>
+                </div>
+                <div class="card-footer">
+                    <div>
+                        <span><box-icon type='solid' name='show'></box-icon> 73</span>
+                        <span><box-icon name='time'></box-icon> 23 Sep</span>
+                        <span><box-icon name='calendar-alt' ></box-icon> 18 Fev</span>
+                    </div>
+                    <box-icon name='pin'></box-icon>
+                </div>
+            </div>
+             <div class="card">
+                <div class="card-header">
+                    <div class="esquerda">
+                        <img src="https://www.gstatic.com/devrel-devsite/prod/v6dcfc5a6ab74baade852b535c8a876ff20ade102b870fd5f49da5da2dbf570bd/web/images/touchicon-180.png" alt="">
+                        <div>
+                            <h2>Web.dev</h2>
+                            <h6>web.dev</h6>
+                        </div>
+                    </div>
+                    <box-icon name='dots-vertical-rounded'></box-icon>
+                </div>
+                <div class="card-content">
+                    <div class="detalhe"></div>
+                    <p>Guidance to build modern web experinces that work on any browser. Learn about web vitals, PWAs, and more.</p>
+                    <div class="tags">
+                        <div>Performance</div>
+                        <div>Learning</div>
+                        <div>Tips</div>
+                    </div>
+                    <div class="detalhe"></div>
+                </div>
+                <div class="card-footer">
+                    <div>
+                        <span><box-icon type='solid' name='show'></box-icon> 15</span>
+                        <span><box-icon name='time'></box-icon> 16 Aug</span>
+                        <span><box-icon name='calendar-alt' ></box-icon> 15 Fev</span>
+                    </div>
+                    <box-icon name='pin'></box-icon>
+                </div>
+            </div>
+             <div class="card">
+                <div class="card-header">
+                    <div class="esquerda">
+                        <img src="https://images.seeklogo.com/logo-png/35/1/tailwind-css-logo-png_seeklogo-354675.png" alt="">
+                        <div>
+                            <h2>Tailwind CSS</h2>
+                            <h6>tailwindcss.com</h6>
+                        </div>
+                    </div>
+                    <box-icon name='dots-vertical-rounded'></box-icon>
+                </div>
+                <div class="card-content">
+                    <div class="detalhe"></div>
+                    <p>A utility-first CSS framework for rapidly building modern websites without ever leaving your HTML</p>
+                    <div class="tags">
+                        <div>CSS</div>
+                        <div>Framework</div>
+                        <div>Tools</div>
+                    </div>
+                    <div class="detalhe"></div>
+                </div>
+                <div class="card-footer">
+                    <div>
+                        <span><box-icon type='solid' name='show'></box-icon> 52</span>
+                        <span><box-icon name='time'></box-icon> 19 Sep</span>
+                        <span><box-icon name='calendar-alt' ></box-icon> 12 Feb</span>
+                    </div>
+                    <box-icon name='pin'></box-icon>
+                </div>
+            </div>
+        </div>
+
+</body>
+
+</html>
