@@ -152,6 +152,7 @@ body {
         grid-template-columns: repeat(3, 1fr);
         gap: 30px;
         padding: 30px;
+
         & .card {
             background-color: white;
             border-radius: 16px;
@@ -164,7 +165,7 @@ body {
                 gap: 10px;
                 padding: 16px;
 
-                & .esquerda{
+                & .esquerda {
                     display: flex;
                     align-items: center;
                     gap: 10px;
@@ -180,9 +181,11 @@ body {
                 & h2 {
                     font-size: 18px;
                 }
-                & h6{
+
+                & h6 {
                     color: gray;
                 }
+
                 & box-icon {
                     height: 30px;
                     width: 30px;
@@ -192,46 +195,58 @@ body {
                 }
             }
 
-            & .card-content{
+            & .card-content {
                 padding: 0 16px;
-                & p{
+
+                & p {
                     font-size: 14px;
+                    height: 50px;
                     color: #444444;
                     margin-top: 20px;
+                    overflow: hidden;
+                    display: -webkit-box;
+                    -webkit-box-orient: vertical;
+                    -webkit-line-clamp: 3;
+                    line-clamp: 3;
                 }
-                & .tags{
+
+                & .tags {
                     display: flex;
                     gap: 8px;
                     margin-top: 10px;
                     margin-bottom: 20px;
-                    & div{
+
+                    & div {
                         padding: 4px 8px;
                         background-color: #dddddd;
                         font-size: 12px;
                         border-radius: 4px;
                     }
                 }
-                & .detalhe{
+
+                & .detalhe {
                     height: 1px;
                     background-color: #00000025;
                 }
             }
 
-            & .card-footer{
+            & .card-footer {
                 padding: 10px;
                 display: flex;
                 justify-content: space-between;
-                
-                & div{
+
+                & div {
                     display: flex;
                     gap: 10px;
                 }
-                & span{
+
+                & span {
                     gap: 5px;
                     display: flex;
                     align-items: center;
                     font-size: 14px;
-                    & box-icon{
+
+                    & box-icon {
                         width: 16px;
                     }
                 }
